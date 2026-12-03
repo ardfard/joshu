@@ -1,15 +1,19 @@
 {
   "manifest_version": 2,
   "name": "Jyosyu (助手)",
-  "version": "1.0.0",
-  "description": "Jyosyu (助手), your Japanese reading assistant. Select Japanese text on any page, click the 字 icon, and get a word-by-word and kanji-by-kanji breakdown.",
+  "version": "1.1.0",
+  "description": "Jyosyu (助手), your Japanese reading assistant. Select Japanese text on any page, click the 助手 icon, and get a word-by-word and kanji-by-kanji breakdown from Claude, GPT, Gemini, DeepSeek or Muse.",
   "icons": {
     "48": "icons/icon.svg",
     "96": "icons/icon.svg"
   },
   "permissions": [
     "storage",
-    "https://api.anthropic.com/*"
+    "https://api.anthropic.com/*",
+    "https://api.openai.com/*",
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.deepseek.com/*",
+    "https://api.meta.ai/*"
   ],
   "background": {
     "scripts": [

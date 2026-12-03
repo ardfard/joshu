@@ -24,10 +24,10 @@ window.__KB_STYLES__ = `
 /* Floating trigger icon */
 .kb-trigger {
   position: absolute;
-  width: 28px; height: 28px;
+  height: 26px; padding: 0 7px;
   border: none; border-radius: 7px;
   background: var(--accent); color: var(--white);
-  font: 700 16px/28px var(--jp);
+  font: 700 12.5px/26px var(--jp); letter-spacing: 0.02em; white-space: nowrap;
   text-align: center;
   cursor: pointer;
   box-shadow: 0 2px 8px #0000002E;
@@ -59,9 +59,9 @@ window.__KB_STYLES__ = `
   flex-shrink: 0;
 }
 .kb-logo {
-  width: 22px; height: 22px; border-radius: 5px;
+  height: 22px; padding: 0 5px; border-radius: 5px;
   background: var(--accent); color: var(--white);
-  font: 700 13px/22px var(--jp); text-align: center;
+  font: 700 11.5px/22px var(--jp); text-align: center; white-space: nowrap;
 }
 .kb-title { font-weight: 600; font-size: 14px; flex: 1; }
 .kb-icon-btn {
