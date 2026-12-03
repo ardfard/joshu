@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Jyosyu settings</title>
+  <style>
+    body { font: 14px/1.45 Inter, -apple-system, "Segoe UI", sans-serif; color: #1C1917; margin: 0; padding: 20px; max-width: 520px; }
+    h1 { font-size: 16px; display: flex; align-items: center; gap: 8px; margin: 0 0 16px; }
+    h1 img { width: 22px; height: 22px; }
+    label { display: block; font-weight: 600; font-size: 12.5px; margin: 14px 0 6px; }
+    input, select { width: 100%; box-sizing: border-box; padding: 8px 10px; border: 1px solid #E7E5E4; border-radius: 6px; font: inherit; background: #fff; }
+    input:focus, select:focus { outline: 2px solid #C2410C33; border-color: #C2410C; }
+    .hint { color: #78716C; font-size: 12px; margin-top: 5px; }
+    .hint a { color: #C2410C; }
+    .row { display: flex; gap: 8px; margin-top: 18px; align-items: center; }
+    button { border: none; border-radius: 6px; padding: 8px 14px; font: 600 13px inherit; cursor: pointer; background: #C2410C; color: #fff; }
+    button.secondary { background: #F5F5F4; color: #1C1917; }
+    #status { font-size: 12.5px; color: #78716C; }
+    #status.ok { color: #15803D; } #status.err { color: #B91C1C; }
+  </style>
+</head>
+<body>
+  <h1><img src="icons/icon.svg" alt=""> Jyosyu <span style="font-weight:400;color:#78716C">助手</span></h1>
+  <p class="hint" style="margin:0">Select Japanese text on any page, then click the 字 icon that appears next to it.</p>
+
+  <label for="apiKey">Anthropic API key</label>
+  <input id="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-...">
+  <div class="hint">Stored only in this browser profile and sent only to api.anthropic.com. Get a key at <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com</a>.</div>
+
+  <label for="model">Model</label>
+  <select id="model">
+    <option value="claude-opus-5-5">Claude Opus 5.5 (best quality)</option>
+    <option value="claude-sonnet-5-5">Claude Sonnet 5.5 (faster, cheaper)</option>
+    <option value="claude-haiku-5-5">Claude Haiku 5.5 (fastest, cheapest)</option>
+  </select>
+
+  <div class="row">
+    <button id="save">Save</button>
+    <button id="test" class="secondary">Test with 日本語</button>
+    <span id="status" role="status"></span>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
