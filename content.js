@@ -58,7 +58,7 @@
 
   function ensureHost() {
     if (host && host.isConnected) return;
-    host = document.createElement("jyosyu-root");
+    host = document.createElement("joshu-root");
     host.style.cssText = "position:absolute;top:0;left:0;width:0;height:0;z-index:2147483647;";
     root = host.attachShadow({ mode: "closed" });
     const style = document.createElement("style");
@@ -195,12 +195,12 @@
     const body = h("div", { class: "kb-body" });
     const card = h(
       "div",
-      { class: "kb-popup", role: "dialog", "aria-label": "Jyosyu 助手" },
+      { class: "kb-popup", role: "dialog", "aria-label": "Joshu 助手" },
       h(
         "div",
         { class: "kb-header" },
         h("div", { class: "kb-logo", text: "助手" }),
-        h("div", { class: "kb-title", text: "Jyosyu 助手" }),
+        h("div", { class: "kb-title", text: "Joshu 助手" }),
         h("button", { class: "kb-icon-btn", title: "Listen", "aria-label": "Listen", onclick: () => speak(text) }, svgIcon(ICON_SPEAKER)),
         h("button", { class: "kb-icon-btn", title: "Close", "aria-label": "Close", onclick: hideAll }, svgIcon(ICON_CLOSE))
       ),

@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
-  "name": "Jyosyu (助手)",
+  "name": "Joshu (助手)",
   "version": "1.1.0",
-  "description": "Jyosyu (助手), your Japanese reading assistant. Select Japanese text on any page, click the 助手 icon, and get a word-by-word and kanji-by-kanji breakdown from Claude, GPT, Gemini, DeepSeek or Muse.",
+  "description": "Joshu (助手), your Japanese reading assistant. Select Japanese text on any page, click the 助手 icon, and get a word-by-word and kanji-by-kanji breakdown from Claude, GPT, Gemini, DeepSeek or Muse.",
   "icons": {
     "48": "icons/icon.svg",
     "96": "icons/icon.svg"
@@ -35,7 +35,7 @@
   ],
   "browser_action": {
     "default_icon": "icons/icon.svg",
-    "default_title": "Jyosyu settings"
+    "default_title": "Joshu settings"
   },
   "options_ui": {
     "page": "options.html",
@@ -43,7 +43,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "jyosyu@local",
+      "id": "joshu@ardfard",
       "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": [

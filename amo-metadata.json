@@ -1,0 +1,9 @@
+{
+  "summary": {
+    "en-US": "Select Japanese text on any page and click the 助手 icon for a breakdown: reading, translation, every word, and every kanji with readings, strokes, JLPT level and parts. Uses your own Claude, GPT, Gemini, DeepSeek or Muse API key."
+  },
+  "categories": ["language-support"],
+  "version": {
+    "license": "MIT"
+  }
+}

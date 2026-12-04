@@ -1,6 +1,6 @@
-# Jyosyu 助手 (Firefox extension)
+# Joshu 助手 (Firefox extension)
 
-Jyosyu (助手, "assistant") is a Japanese reading helper. Select Japanese text on any web page and a small 助手 icon appears next to it. Click the icon to open a popup that breaks the text down:
+Joshu (助手, "assistant") is a Japanese reading helper. Select Japanese text on any web page and a small 助手 icon appears next to it. Click the icon to open a popup that breaks the text down:
 
 - reading in hiragana and romaji, plus an English translation
 - each word: reading, meaning, part of speech, JLPT level, and dictionary form for conjugated words
@@ -48,3 +48,22 @@ Firefox removes a temporary add-on when it restarts. To keep it installed, sign 
 ```sh
 pen --in designs/popup.pen --out designs/popup.pen --prompt "..." --export designs/popup.png --export-scale 2
 ```
+
+## Publishing to AMO
+
+The package leaves out docs and designs (see `web-ext-config.mjs`). `amo-metadata.json` holds the listing summary, category and license that AMO needs for the first listed version.
+
+1. Create API credentials at <https://addons.mozilla.org/developers/addon/api/key/>.
+2. Sign and submit:
+
+   ```sh
+   export WEB_EXT_API_KEY=...      # JWT issuer
+   export WEB_EXT_API_SECRET=...   # JWT secret
+   npx web-ext sign --channel=listed --amo-metadata=amo-metadata.json
+   ```
+
+3. In the AMO Developer Hub, open the add-on's **Edit Product Page** and paste `PRIVACY.md` as the privacy policy. AMO requires one because the add-on sends selected text to AI providers.
+
+## License
+
+MIT. See `LICENSE`.
